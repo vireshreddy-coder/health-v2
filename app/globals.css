@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body {
+  background: #07070C;
+  color: #EFEFEF;
+  font-family: 'DM Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar { width: 3px; height: 3px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.08); border-radius: 2px; }
+
+.font-display { font-family: 'Syne', sans-serif; }
+
+/* Glow accents */
+.accent-glow {
+  box-shadow: 0 0 20px rgba(184, 255, 0, 0.15);
+}
+.warm-glow {
+  box-shadow: 0 0 20px rgba(255, 92, 53, 0.15);
+}
+
+/* Ring progress animation */
+.ring-fill {
+  transition: stroke-dashoffset 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Input styles */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input, textarea, select {
+  background: #13131F;
+  border: 1px solid rgba(255,255,255,0.08);
+  color: #EFEFEF;
+  border-radius: 0.75rem;
+  padding: 0.625rem 0.875rem;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.9rem;
+  outline: none;
+  width: 100%;
+  transition: border-color 0.2s;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: rgba(184, 255, 0, 0.3);
+}
+
+::placeholder { color: #5A5A6E; }
+
+/* Card base */
+.card {
+  background: #0D0D17;
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 1rem;
+  padding: 1.25rem;
+}
+
+/* Checkbox custom */
+input[type="checkbox"] {
+  width: 1.1rem;
+  height: 1.1rem;
+  accent-color: #B8FF00;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+/* Tab active */
+.tab-active {
+  background: rgba(184,255,0,0.1);
+  color: #B8FF00;
+}
